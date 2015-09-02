@@ -1,0 +1,1 @@
+Prints a string 'Test string' in the console. Used to verify namespace access works properly.
