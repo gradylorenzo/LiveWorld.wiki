@@ -1,5 +1,5 @@
 Welcome to the LiveWorld wiki!
 
-Core Classes:
+Core Namespaces:
 
 LiveWorld
