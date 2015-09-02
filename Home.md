@@ -2,4 +2,4 @@ Welcome to the LiveWorld wiki!
 
 Core Namespaces:
 
-LiveWorld
+[LiveWorld](https://github.com/gradylorenzo/LiveWorld/wiki/LiveWorld)
