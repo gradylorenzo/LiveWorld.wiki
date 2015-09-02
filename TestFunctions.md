@@ -1,3 +1,9 @@
 Methods member of class 'TestFunctions'
 
-[Test](https://github.com/gradylorenzo/LiveWorld/wiki/Test)
+| Method | Input | Return |
+|:-------|:------|:-------|
+|test()  | No input | No return value |
+
+**Test**
+public static void Test();<br/>
+Prints a string 'Test string' in the console. Used to verify namespace access works properly.
